@@ -1,4 +1,4 @@
-# SINfi
+<h1 align="center">SINfi</h1>
 
 <div align="center">
 

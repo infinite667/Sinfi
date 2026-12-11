@@ -18,15 +18,15 @@
 - [Requirements](#requirements)
 - [Usage](#usage)
 - [Handshake Cracking](#handshake-cracking)
-- [Maintainer](#maintainer)
+- [Researcher](#researcher)
+
+---
 
 ---
 
 > A Linux Wi-Fi auditing interface built around wifite for authorized assessment environments.
 
 **SINfi** is an automated WiFi auditing tool for Linux based operating systems. It is designed to act as an extension and wrapper for `wifite`, streamlining the process of attacking WiFi networks to crack their passwords.
-
-
 
 ## Features
 
@@ -68,6 +68,8 @@ The repository includes a companion file `Crack Handshake` which contains instru
 ---
 **Disclaimer**: This tool is for educational purposes and authorized auditing only. Usage of SINfi for attacking targets without prior mutual consent is illegal. It is the end user's responsibility to obey all applicable local, state, and federal laws.
 
-## Maintainer
+## Researcher
 
-Murat Mehmeti — [infinite667](https://github.com/infinite667).
+**Murat Mehmeti** — [infinite667](https://github.com/infinite667)
+
+[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)

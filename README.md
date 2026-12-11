@@ -1,5 +1,7 @@
 # SINfi
 
+> A Linux Wi-Fi auditing interface built around wifite for authorized assessment environments.
+
 **SINfi** is an automated WiFi auditing tool for Linux based operating systems. It is designed to act as an extension and wrapper for `wifite`, streamlining the process of attacking WiFi networks to crack their passwords.
 
 *Script by [infinite667*

@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![Language: Shell](https://img.shields.io/badge/Language-Shell-4EAA25?style=flat-square) ![Target: Linux](https://img.shields.io/badge/Target-Linux-FCC624?style=flat-square) ![Project: Wi-Fi Audit Tool](https://img.shields.io/badge/Project-Wi-Fi%20Audit%20Tool-5B6CFF?style=flat-square)
+![Language: Shell](https://img.shields.io/badge/Language-Shell-4EAA25?style=flat-square) ![Target: Linux](https://img.shields.io/badge/Target-Linux-FCC624?style=flat-square) ![Project: Wi-Fi Audit Tool](https://img.shields.io/badge/Project-Wi--Fi%20Audit%20Tool-5B6CFF?style=flat-square)
 
 *A Linux Wi-Fi auditing interface built around wifite for authorized assessment environments.*
 
